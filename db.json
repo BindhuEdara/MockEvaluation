@@ -1,4 +1,11 @@
 {
-  "products":[],
-  "orders":[]
+  "products": [
+    {
+      "id": 1769006193753,
+      "name": "Mobile",
+      "price": 20000,
+      "stock": 10
+    }
+  ],
+  "orders": []
 }
